@@ -1,0 +1,300 @@
+/* ==UserStyle==
+@name SoundCloud Sway
+@namespace github.com/hxehex/userstyles/soundcloud
+@version 1.0.0
+@description Dark plum and rose palette for SoundCloud
+@author hxehex
+@license MIT
+@homepageURL https://github.com/hxehex/soundcloud-sway
+@supportURL https://github.com/hxehex/soundcloud-sway/issues
+@updateURL https://raw.githubusercontent.com/hxehex/soundcloud-sway/main/soundcloud-sway.user.css
+==/UserStyle== */
+
+@-moz-document domain("soundcloud.com") {
+  /* Both theme classes get the same palette so light mode does not leak through. */
+  :root,
+  .theme-light,
+  .theme-dark {
+    /* Surfaces and text */
+    --surface-color: #332729;
+    --surface-rgb: 51, 39, 41;
+    --background-surface-color: #332729;
+    --background-highlight-color: #433336;
+    --highlight-color: #433336;
+    --highlight-rgb: 67, 51, 54;
+    --primary-color: #fcd9e0;
+    --primary-rgb: 252, 217, 224;
+    --secondary-color: #c2a4ab;
+    --secondary-rgb: 194, 164, 171;
+    --font-primary-color: #fcd9e0;
+    --font-secondary-color: #c2a4ab;
+
+    /* Accent and links */
+    --special-color: #e89393;
+    --special-rgb: 232, 147, 147;
+    --font-special-color: #e89393;
+    --link-color: #e89393;
+    --link-rgb: 232, 147, 147;
+    --font-link-color: #e89393;
+
+    /* Status */
+    --success-color: #9db58a;
+    --success-rgb: 157, 181, 138;
+    --success-surface-color: rgba(157, 181, 138, 0.2);
+    --success-surface-rgb: 157, 181, 138, 0.2;
+    --warning-surface-color: rgba(227, 181, 138, 0.2);
+    --warning-surface-rgb: 227, 181, 138, 0.2;
+    --error-color: #ac4142;
+    --error-rgb: 172, 65, 66;
+    --error-surface-color: rgba(172, 65, 66, 0.2);
+    --error-surface-rgb: 172, 65, 66, 0.2;
+    --font-error-color: #ac4142;
+    --mui-error-dark-color: #ac4142;
+
+    /* Artist and support accents */
+    --artist-color: #d991a8;
+    --artist-rgb: 217, 145, 168;
+    --artist-surface-color: #433336;
+    --artist-surface-rgb: 67, 51, 54;
+    --artist-pro-color: #e3b58a;
+    --artist-pro-rgb: 227, 181, 138;
+    --artist-pro-surface-color: #433336;
+    --artist-pro-surface-rgb: 67, 51, 54;
+    --support-bg-color: #9db58a;
+    --support-bg-rgb: 157, 181, 138;
+    --support-text-color: #332729;
+    --support-text-rgb: 51, 39, 41;
+    --support-hover-bg-color: rgba(157, 181, 138, 0.24);
+    --support-hover-bg-rgb: 157, 181, 138, 0.24;
+    --support-hover-text-color: #9db58a;
+    --support-hover-text-rgb: 157, 181, 138;
+
+    /* Absolute colours, inverted alongside the theme */
+    --white-color: #332729;
+    --white-rgb: 51, 39, 41;
+    --black-color: #241a1c;
+    --black-rgb: 36, 26, 28;
+    --background-light-color: #332729;
+    --background-dark-color: #241a1c;
+    --font-light-color: #332729;
+    --font-dark-color: #241a1c;
+    --transparent-color: transparent;
+
+    /* Brand */
+    --goPlus-color: linear-gradient(135deg, #d991a8, #eba88a);
+    --facebook-color: #a9b6d4;
+    --facebook-rgb: 169, 182, 212;
+    --twitter-color: #b9c6de;
+    --twitter-rgb: 185, 198, 222;
+    --pinterest-color: #ac4142;
+    --pinterest-rgb: 172, 65, 66;
+    --tumblr-color: #c7b3cf;
+    --tumblr-rgb: 199, 179, 207;
+
+    /* Scrims and image borders */
+    --overlay-color: rgba(252, 217, 224, 0.4);
+    --overlay-rgb: 252, 217, 224, 0.4;
+    --overlay-default-color: rgba(252, 217, 224, 0.4);
+    --imageBorder-color: rgba(252, 217, 224, 0.15);
+    --imageBorder-rgb: 252, 217, 224, 0.15;
+
+    /* Buttons */
+    --button-light-background-color: #332729;
+    --button-light-font-color: #fcd9e0;
+    --button-dark-background-color: #241a1c;
+    --button-dark-font-color: #fcd9e0;
+    --button-special-background-color: #e89393;
+    --button-special-font-color: #241a1c;
+    --button-focused-box-shadow: 0 0 0 2px #e89393 inset;
+
+    --button-primary-background-color: #e89393;
+    --button-primary-font-color: #241a1c;
+    --button-primary-hover-font-color: rgba(36, 26, 28, 0.4);
+    --button-primary-disabled-background-color: #523f43;
+    --button-primary-disabled-font-color: #735b60;
+    --button-primary-selected-background-color: #433336;
+    --button-primary-selected-font-color: #e89393;
+    --button-primary-selected-hover-font-color: rgba(232, 147, 147, 0.4);
+    --button-primary-selected-active-background-color: #433336;
+    --button-primary-selected-active-font-color: #e89393;
+    --button-primary-loading-background-color: #e89393;
+    --button-primary-loading-font-color: rgba(36, 26, 28, 0.6);
+    --button-primary-loading-icon-color: #241a1c;
+    --button-primary-active-background-color: #e89393;
+    --button-primary-active-font-color: #241a1c;
+
+    --button-secondary-background-color: #433336;
+    --button-secondary-font-color: #fcd9e0;
+    --button-secondary-hover-font-color: rgba(252, 217, 224, 0.4);
+    --button-secondary-disabled-background-color: #433336;
+    --button-secondary-disabled-font-color: #735b60;
+    --button-secondary-selected-background-color: #433336;
+    --button-secondary-selected-font-color: #e89393;
+    --button-secondary-selected-hover-font-color: rgba(232, 147, 147, 0.4);
+    --button-secondary-selected-active-background-color: #433336;
+    --button-secondary-selected-active-font-color: #e89393;
+    --button-secondary-loading-background-color: #433336;
+    --button-secondary-loading-font-color: rgba(252, 217, 224, 0.6);
+    --button-secondary-loading-icon-color: #fcd9e0;
+    --button-secondary-active-background-color: #433336;
+    --button-secondary-active-font-color: #fcd9e0;
+
+    --button-tertiary-background-color: #332729;
+    --button-tertiary-font-color: #fcd9e0;
+    --button-tertiary-hover-font-color: rgba(252, 217, 224, 0.4);
+    --button-tertiary-disabled-background-color: #332729;
+    --button-tertiary-disabled-font-color: #735b60;
+    --button-tertiary-selected-background-color: #332729;
+    --button-tertiary-selected-font-color: #e89393;
+    --button-tertiary-selected-hover-font-color: rgba(232, 147, 147, 0.4);
+    --button-tertiary-selected-active-background-color: #332729;
+    --button-tertiary-selected-active-font-color: #e89393;
+    --button-tertiary-loading-background-color: #332729;
+    --button-tertiary-loading-font-color: rgba(252, 217, 224, 0.6);
+    --button-tertiary-loading-icon-color: #fcd9e0;
+    --button-tertiary-active-background-color: #332729;
+    --button-tertiary-active-font-color: #fcd9e0;
+
+    /* Links */
+    --link-standard-color: #e89393;
+    --link-standard-hover-color: #e89393;
+    --link-standard-active-color: rgba(232, 147, 147, 0.6);
+    --link-standard-disabled-color: rgba(232, 147, 147, 0.6);
+    --link-standard-focus-box-shadow: 0 0 0 2px #e89393;
+    --link-primary-color: #fcd9e0;
+    --link-primary-hover-color: rgba(252, 217, 224, 0.4);
+    --link-primary-active-color: rgba(252, 217, 224, 0.6);
+    --link-primary-disabled-color: rgba(252, 217, 224, 0.6);
+    --link-primary-focus-box-shadow: 0 0 0 2px #e89393;
+    --link-secondary-color: #c2a4ab;
+    --link-secondary-hover-color: rgba(194, 164, 171, 0.4);
+    --link-secondary-active-color: rgba(194, 164, 171, 0.6);
+    --link-secondary-disabled-color: rgba(194, 164, 171, 0.6);
+    --link-secondary-focus-box-shadow: 0 0 0 2px #e89393;
+
+    /* Tags */
+    --tag-focused-box-shadow: 0 0 0 2px #e89393 inset;
+    --tag-default-background-color: #433336;
+    --tag-default-font-color: #fcd9e0;
+    --tag-default-font-hover-color: rgba(252, 217, 224, 0.4);
+    --tag-selected-background-color: #e89393;
+    --tag-selected-font-color: #241a1c;
+    --tag-selected-font-hover-color: rgba(36, 26, 28, 0.4);
+
+    /* Inputs */
+    --input-default-background-color: #433336;
+    --input-default-font-color: #fcd9e0;
+    --input-default-border-color: transparent;
+    --input-placeholder-background-color: #433336;
+    --input-placeholder-font-color: #866c72;
+    --input-placeholder-border-color: transparent;
+    --input-focused-background-color: #433336;
+    --input-focused-border-color: #735b60;
+    --input-focused-font-color: #fcd9e0;
+    --input-invalid-background-color: #433336;
+    --input-invalid-border-color: #ac4142;
+    --input-invalid-font-color: #ac4142;
+    --input-disabled-background-color: rgba(252, 217, 224, 0.15);
+    --input-disabled-font-color: #735b60;
+    --input-disabled-border-color: transparent;
+
+    /* Checkboxes */
+    --checkbox-default-background-color: transparent;
+    --checkbox-default-border-color: #866c72;
+    --checkbox-checked-background-color: #e89393;
+    --checkbox-checked-border-color: #e89393;
+
+    /* Toggles */
+    --toggle-focused-box-shadow: 0 0 0 2px #e89393;
+    --toggle-on-body-color: #e89393;
+    --toggle-on-body-hover-color: #e89393;
+    --toggle-on-handle-color: #332729;
+    --toggle-on-handle-hover-color: rgba(51, 39, 41, 0.4);
+    --toggle-off-body-color: #523f43;
+    --toggle-off-body-hover-color: #523f43;
+    --toggle-off-handle-color: #332729;
+    --toggle-off-handle-hover-color: rgba(51, 39, 41, 0.4);
+
+    /* Material UI palette. Channel variants are space-separated, unlike -rgb tokens. */
+    --mui-palette-common-black: #241a1c;
+    --mui-palette-common-white: #332729;
+    --mui-palette-background-default: #332729;
+    --mui-palette-background-defaultChannel: 51 39 41;
+    --mui-palette-background-paper: #2b2022;
+    --mui-palette-background-paperChannel: 43 32 34;
+    --mui-palette-text-primary: #fcd9e0;
+    --mui-palette-text-primaryChannel: 252 217 224;
+    --mui-palette-text-secondary: #c2a4ab;
+    --mui-palette-text-secondaryChannel: 194 164 171;
+    --mui-palette-text-disabled: rgba(252, 217, 224, 0.5);
+    --mui-palette-divider: rgba(252, 217, 224, 0.12);
+    --mui-palette-primary-main: #e89393;
+    --mui-palette-primary-light: #e89393;
+    --mui-palette-primary-dark: #e89393;
+    --mui-palette-primary-contrastText: #241a1c;
+    --mui-palette-primary-mainChannel: 232 147 147;
+    --mui-palette-secondary-main: #c7b3cf;
+    --mui-palette-secondary-light: #c7b3cf;
+    --mui-palette-secondary-dark: #c7b3cf;
+    --mui-palette-secondary-contrastText: #241a1c;
+    --mui-palette-secondary-mainChannel: 199 179 207;
+    --mui-palette-error-main: #ac4142;
+    --mui-palette-error-light: #ac4142;
+    --mui-palette-error-dark: #ac4142;
+    --mui-palette-error-contrastText: #241a1c;
+    --mui-palette-error-mainChannel: 172 65 66;
+    --mui-palette-warning-main: #e3b58a;
+    --mui-palette-warning-light: #e3b58a;
+    --mui-palette-warning-dark: #e3b58a;
+    --mui-palette-warning-contrastText: #241a1c;
+    --mui-palette-warning-mainChannel: 227 181 138;
+    --mui-palette-info-main: #b9c6de;
+    --mui-palette-info-light: #b9c6de;
+    --mui-palette-info-dark: #b9c6de;
+    --mui-palette-info-contrastText: #241a1c;
+    --mui-palette-info-mainChannel: 185 198 222;
+    --mui-palette-success-main: #9db58a;
+    --mui-palette-success-light: #9db58a;
+    --mui-palette-success-dark: #9db58a;
+    --mui-palette-success-contrastText: #241a1c;
+    --mui-palette-success-mainChannel: 157 181 138;
+    --mui-palette-action-active: #fcd9e0;
+    --mui-palette-action-hover: rgba(252, 217, 224, 0.08);
+    --mui-palette-action-hoverOpacity: 0.08;
+    --mui-palette-action-selected: rgba(252, 217, 224, 0.16);
+    --mui-palette-action-selectedOpacity: 0.16;
+    --mui-palette-action-disabled: rgba(252, 217, 224, 0.38);
+    --mui-palette-action-disabledOpacity: 0.38;
+    --mui-palette-action-disabledBackground: rgba(252, 217, 224, 0.12);
+    --mui-palette-action-focus: rgba(252, 217, 224, 0.12);
+    --mui-palette-action-focusOpacity: 0.12;
+  }
+
+  /* Queue area paints an opaque image instead of using a token. */
+  .queue__itemsHeight {
+    background-color: #332729;
+    background-image: none;
+  }
+
+  /* Sidebar "more" control has a hardcoded grey. */
+  .sidebarHeader__more {
+    color: #866c72;
+  }
+
+  /* Legacy buttons bypass the token system. */
+  .mui-btn,
+  .mui-btn:visited {
+    background-color: #e89393;
+    color: #241a1c;
+  }
+
+  .mui-btn.mui-btn-secondary {
+    background-color: #433336;
+    color: #fcd9e0;
+  }
+
+  /* Waveform is a JS-painted canvas: filter maps SoundCloud orange to the accent. */
+  .waveform__scene {
+    filter: hue-rotate(-25deg) saturate(0.3) brightness(1.5);
+  }
+}
