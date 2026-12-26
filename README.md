@@ -1,6 +1,6 @@
-# SoundCloud Sway
+# SoundCloud Ume
 
-A dark plum and rose userstyle for [SoundCloud](https://soundcloud.com), built for Stylus.
+The **Ume** palette (dark plum and rose) as a userstyle for [SoundCloud](https://soundcloud.com), built for Stylus.
 
 ## Palette
 
@@ -16,7 +16,7 @@ A dark plum and rose userstyle for [SoundCloud](https://soundcloud.com), built f
 ## Install
 
 1. Install [Stylus](https://github.com/openstyles/stylus) in your browser.
-2. Open [`soundcloud-sway.user.css`](./soundcloud-sway.user.css) and click the raw view, or drop the file into the browser — Stylus will offer to install it.
+2. Open [`soundcloud-ume.user.css`](./soundcloud-ume.user.css) and click the raw view, or drop the file into the browser — Stylus will offer to install it.
 3. Open SoundCloud and enable the style.
 
 Stylus checks `@updateURL` for updates, so future changes land automatically.
