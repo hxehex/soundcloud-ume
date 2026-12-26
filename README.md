@@ -16,7 +16,7 @@ The **Ume** palette (dark plum and rose) as a userstyle for [SoundCloud](https:/
 ## Install
 
 1. Install [Stylus](https://github.com/openstyles/stylus) in your browser.
-2. Open [`soundcloud-ume.user.css`](./soundcloud-ume.user.css) and click the raw view, or drop the file into the browser — Stylus will offer to install it.
+2. Open the [raw userstyle](https://raw.githubusercontent.com/hxehex/soundcloud-ume/main/soundcloud-ume.user.css) — Stylus will detect `.user.css` and offer to install it. Or use **Stylus → Manage → Install from URL** with the same link.
 3. Open SoundCloud and enable the style.
 
 Stylus checks `@updateURL` for updates, so future changes land automatically.
